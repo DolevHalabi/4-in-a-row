@@ -1,0 +1,14 @@
+{
+  "name": "project_server",
+  "version": "1.0.0",
+  "description": "server sidr for project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Dolev Halabi",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.15.0"
+  }
+}

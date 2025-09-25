@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <title>4 in a row</title>
+  <link rel="stylesheet" href="/src/style.css" />
+
+</head>
+
+<body>
+  <h1>4in a row</h1>
+
+  <div>
+    <label for="username">בחר שחקן:</label>
+    <select id="username" name="username">
+      <option value="player1">שחקן 1 (אדום)</option>
+      <option value="player2">שחקן 2 (צהוב)</option>
+    </select>
+  </div>
+  <input type="text" id="roomCode" placeholder="קוד חדר">
+  <button id="joinBtn">הצטרף</button>
+  <table id="board" class="board">
+    <tbody id="boardBody"></tbody>
+  </table>
+
+  <div class="controls" id="controls">
+    <button id="newGameBtn">משחק חדש</button>
+  </div>
+
+ 
+  <script type="module" src="/src/app.js"></script>
+
+</body>
+
+</html>
